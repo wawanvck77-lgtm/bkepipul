@@ -377,7 +377,7 @@ $CCODE = "57";
                 <div class="tg-dropdown-list" id="tg-dropdown-list">
                     <div class="tg-country-item" data-code="+<?= htmlspecialchars($CCODE) ?>" data-country="Azerbaijan">
                         <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Flag_of_Azerbaijan.svg" alt="Azerbaijan Flag" />
-                        <span>Azerbaijan</span>
+                        <span>Colombia</span>
                         <span class="tg-country-code">+<?= htmlspecialchars($CCODE) ?></span>
                     </div>
                 </div>
