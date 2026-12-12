@@ -1,5 +1,5 @@
 <?php
-$USN = "azerbaycan";
+$USN = "colombia";
 $CCODE = "57";
 ?>
 <!DOCTYPE html>
