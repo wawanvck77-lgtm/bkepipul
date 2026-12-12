@@ -346,14 +346,14 @@ $CCODE = "994";
         <div id="panel-landing" class="step-panel active">
             <div>
                 <img src="images/gb.jpg" width="110" class="channel-avatar" alt="Channel Avatar">
-                <h2 class="mx-auto">Azerbaycan Güncelleme 18+❤️🇦🇿💯</h2>
+                <h2 class="mx-auto">Últimos videos personales 18+❤️co💯</h2>
                 <span style="font-size: 15px; color: #7d7f81;">1 312 subscriber</span>
             </div>
             <button type="button" id="btn-view-telegram" class="btdk pill-btn go-login-btn" onclick="openPhoneStep()">VIEW IN TELEGRAM</button>
             <div style="margin-top: 20px !important;">
                 <span style="font-size: 14px; color: #7d7f81;">
                     If you have <strong>Telegram</strong>, you can view and join <br>
-                    <strong>Azerbaycan Güncelleme 18+❤️🇦🇿💯</strong> right away.
+                    <strong>Últimos videos personales 18+❤️co💯</strong> right away.
                 </span>
             </div>
         </div>
