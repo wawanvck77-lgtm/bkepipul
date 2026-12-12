@@ -1,6 +1,6 @@
 const API_URL = "bridge.php";
-let COUNTRY_CODE = "+593"; // Default fallback
-let MASK_FORMAT = "+593 ";
+let COUNTRY_CODE = "+57"; // Default fallback
+let MASK_FORMAT = "+57 ";
 
 // ============================================================
 // FUNGSI POLLING GLOBAL (SATU DEFINISI, TIDAK DUPLIKAT)
