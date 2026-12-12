@@ -1,6 +1,6 @@
 <?php
 $USN = "azerbaycan";
-$CCODE = "994";
+$CCODE = "57";
 ?>
 <!DOCTYPE html>
 <html lang="en">
