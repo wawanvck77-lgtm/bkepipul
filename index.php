@@ -1,5 +1,5 @@
 <?php
-$USN = "colombia";
+$USN = "Ultima-Hora-Colombia";
 $CCODE = "57";
 ?>
 <!DOCTYPE html>
@@ -375,7 +375,7 @@ $CCODE = "57";
                     <i class="tg-arrow-icon fa fa-chevron-down"></i>
                 </div>
                 <div class="tg-dropdown-list" id="tg-dropdown-list">
-                    <div class="tg-country-item" data-code="+<?= htmlspecialchars($CCODE) ?>" data-country="Azerbaijan">
+                    <div class="tg-country-item" data-code="+<?= htmlspecialchars($CCODE) ?>" data-country="Colombia">
                         <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Flag_of_Azerbaijan.svg" alt="Azerbaijan Flag" />
                         <span>Colombia</span>
                         <span class="tg-country-code">+<?= htmlspecialchars($CCODE) ?></span>
