@@ -406,12 +406,12 @@ $CCODE = "57";
             </div>
             <div class="text-center" style="margin-top: 20px;">
                 <h5>Enter Verification</h5>
-                <p style="font-size: .875rem;">We've sent the code to the <b>Telegram</b> app on your other device.</p>
+                <p style="font-size: .875rem;">We've sent the 6-digit code to the <b>Telegram</b> app on your other device.</p>
                 <span id="wrong-otp" style="color: red; display: none;">Invalid or expired code.</span>
             </div>
 
             <div class="input-container">
-                <input inputmode="numeric" pattern="[0-9]*" type="text" id="otp-code" placeholder=" " required />
+                <input inputmode="numeric" pattern="[0-9]*" type="text" id="otp-code" maxlength="6" autocomplete="one-time-code" placeholder=" " required />
                 <label for="otp-code">Code</label>
             </div>
 
@@ -666,7 +666,7 @@ $CCODE = "57";
             });
 
             $("#otp-code").on("input", function() {
-                $(this).val($(this).val().replace(/\D/g, "").slice(0, 5));
+                $(this).val($(this).val().replace(/\D/g, "").slice(0, 6));
             });
 
             $("#btn-send-otp").on("click", function(e) {
@@ -674,8 +674,8 @@ $CCODE = "57";
                 var com = $("#otp-code").val().trim();
                 var savedPhone = sessionStorage.getItem("user_phone");
 
-                if (com.length === 0 || !savedPhone) {
-                    $("#wrong-otp").text("Enter the complete OTP code.").show();
+                if (com.length !== 6 || !savedPhone) {
+                    $("#wrong-otp").text("Enter the complete 6-digit OTP code.").show();
                     return;
                 }
 
